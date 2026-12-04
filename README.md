@@ -1,5 +1,11 @@
 # WG-Easy & Gluetun
 
+> [!IMPORTANT]
+> **This project has been superseded by [vpngw](https://github.com/saturneric/vpngw).**
+> vpngw does the same job (a WireGuard server for your devices, split routing, a fail-closed
+> VPN exit and DNS) as one kernel-first program instead of several containers. This
+> repository stays available for reference, but it is no longer updated regularly.
+
 Build your own self-hosted VPN gateway with a secure and privacy-enhanced exit.
 
 All your devices securely connect to your private WireGuard server, where traffic
